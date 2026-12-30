@@ -30,4 +30,4 @@ The CRM code is private because it runs real businesses. The first version of th
 
 ## Stack
 
-TypeScript · React · Next.js · Tailwind CSS · Supabase · Postgres · Vercel · Claude Code
+![TypeScript](https://img.shields.io/badge/TypeScript-0f2233?style=for-the-badge&logo=typescript&logoColor=3178C6) ![React](https://img.shields.io/badge/React-0f2233?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-0f2233?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f2233?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4) ![Supabase](https://img.shields.io/badge/Supabase-0f2233?style=for-the-badge&logo=supabase&logoColor=3FCF8E) ![Postgres](https://img.shields.io/badge/Postgres-0f2233?style=for-the-badge&logo=postgresql&logoColor=6FA8DC) ![Vercel](https://img.shields.io/badge/Vercel-0f2233?style=for-the-badge&logo=vercel&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-0f2233?style=for-the-badge&logo=claude&logoColor=D97757)
